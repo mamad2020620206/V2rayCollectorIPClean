@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-07T05:53:46.124050+00:00",
+  "updated_at": "2026-12-07T18:16:51.949662+00:00",
   "channels": 5,
-  "source_configs": 12,
+  "source_configs": 15,
   "clean_ips": 21,
-  "final_configs": 252,
+  "final_configs": 315,
   "log": [
     "OK @AR14N24B: 3 configs",
     "OK @npv_tunnelorg: 3 configs",
     "OK @SOSkeyNET: 3 configs",
-    "OK @proxymaann: 0 configs",
+    "OK @proxymaann: 3 configs",
     "OK @V2raproxykanfing: 3 configs"
   ]
 }
