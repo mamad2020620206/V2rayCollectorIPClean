@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-20T16:43:26.866370+00:00",
+  "updated_at": "2026-12-20T21:02:35.263769+00:00",
   "channels": 5,
-  "source_configs": 12,
+  "source_configs": 6,
   "clean_ips": 21,
-  "final_configs": 252,
+  "final_configs": 126,
   "log": [
-    "OK @AR14N24B: 3 configs",
-    "OK @npv_tunnelorg: 3 configs",
+    "ERR @AR14N24B: <urlopen error _ssl.c:1001: The handshake operation timed out>",
+    "ERR @npv_tunnelorg: <urlopen error _ssl.c:1001: The handshake operation timed out>",
     "OK @SOSkeyNET: 3 configs",
-    "OK @proxymaann: 0 configs",
+    "ERR @proxymaann: <urlopen error _ssl.c:1001: The handshake operation timed out>",
     "OK @V2raproxykanfing: 3 configs"
   ]
 }
